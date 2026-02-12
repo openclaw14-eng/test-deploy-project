@@ -1,0 +1,12 @@
+{
+  "name": "test-deploy-project",
+  "version": "1.0.0",
+  "description": "Test project voor GitHub + Netlify workflow",
+  "scripts": {
+    "deploy": "netlify deploy --prod",
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^23.15.1"
+  }
+}
